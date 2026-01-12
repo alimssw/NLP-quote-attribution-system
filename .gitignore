@@ -1,0 +1,13 @@
+# Exclude large folders
+data/
+models/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+env/
+
+# OS
+.DS_Store
+Thumbs.db
